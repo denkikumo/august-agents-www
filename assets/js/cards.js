@@ -16,7 +16,7 @@ const manufacturers = [
     logo: "/assets/images/manufacturers/peco-logo.svg",
     alt: "Peco",
     website: "https://peco-electric.com/",
-    catalog: "/assets/catalogs/peco-catalog.pdf",
+    catalog: "/assets/catalogs/PECO-Product-Catalog-2027.pdf",
     description: "Electrical Conduit Fittings & Accessories",
     freight: "$1500",
     territory: "CA, NV",
